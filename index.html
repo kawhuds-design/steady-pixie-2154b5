@@ -3,8 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PartshHunter – Find Any Car Part. Anywhere. Fast.</title>
-<meta name="description" content="Partshunter is a global vehicle spare parts marketplace connecting buyers and verified sellers worldwide. Source car parts instantly, wherever you are.">
+<title>Parts Hunter – Find Any Car Part. Anywhere. Fast.</title>
+<meta name="description" content="Parts Hunter: post the car part you need, get quotes from sellers near you, pay in the app and track your delivery. Free on iPhone and Android.">
+<link rel="canonical" href="https://www.partshunter.co.uk/">
+<link rel="icon" type="image/png" href="/assets/parts-hunter-logo-512.png">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parts Hunter">
+<meta property="og:title" content="Parts Hunter – Find Any Car Part. Delivered.">
+<meta property="og:description" content="Post the part you need, get quotes from sellers near you, pay in the app and track your delivery. Free on iPhone and Android.">
+<meta property="og:url" content="https://www.partshunter.co.uk/">
+<meta property="og:image" content="https://www.partshunter.co.uk/assets/og-parts-hunter.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Parts Hunter app: request a car part, get quotes and track your delivery">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Parts Hunter – Find Any Car Part. Delivered.">
+<meta name="twitter:description" content="Post the part you need, get quotes from sellers near you, pay in the app and track your delivery.">
+<meta name="twitter:image" content="https://www.partshunter.co.uk/assets/og-parts-hunter.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://www.partshunter.co.uk/#org","name":"Parts Hunter","legalName":"KAWHUDS GROUP LTD","url":"https://www.partshunter.co.uk/","logo":"https://www.partshunter.co.uk/assets/parts-hunter-logo-512.png","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@partshunter.co.uk","telephone":"+44 7848 428 419"},"sameAs":["https://www.tiktok.com/@partshunter"]},
+{"@type":"WebSite","@id":"https://www.partshunter.co.uk/#website","url":"https://www.partshunter.co.uk/","name":"Parts Hunter","publisher":{"@id":"https://www.partshunter.co.uk/#org"}},
+{"@type":"MobileApplication","name":"Parts Hunter","operatingSystem":"ANDROID, IOS","applicationCategory":"ShoppingApplication","description":"Post the car part you need, get quotes from sellers near you, pay in the app and track your delivery.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":["https://play.google.com/store/apps/details?id=com.partshunter.app","https://apps.apple.com/app/id6789547633"],"publisher":{"@id":"https://www.partshunter.co.uk/#org"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Parts Hunter?","acceptedAnswer":{"@type":"Answer","text":"Parts Hunter is an app where you post the car part you need, sellers near you send their price, you pay in the app and track the delivery."}},
+{"@type":"Question","name":"Is the app free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Parts Hunter is free to download on iPhone and Android."}},
+{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"You pay inside the app. The payment options available to you depend on your country and are shown at checkout."}},
+{"@type":"Question","name":"How do I sell on Parts Hunter?","acceptedAnswer":{"@type":"Answer","text":"Download the app, choose Seller when you sign up, add your store and payout details, and wait for approval. Approved sellers can see buyer requests and send quotes."}},
+{"@type":"Question","name":"How do I deliver parts as a rider?","acceptedAnswer":{"@type":"Answer","text":"Download the app, choose Rider when you sign up, upload the documents the app asks for and wait for approval. Approved riders choose which delivery jobs to accept."}},
+{"@type":"Question","name":"How do I delete my account?","acceptedAnswer":{"@type":"Answer","text":"You can request deletion of your account and data at https://www.partshunter.co.uk/delete-account.html or by emailing support@partshunter.co.uk."}}
+]}
+]}
+</script>
 <meta name="keywords" content="car parts marketplace, auto spares, buy car parts online, vehicle spare parts, auto parts UK, car parts South Africa">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -193,23 +224,53 @@
     .ogrid{grid-template-columns:1fr}
   }
 </style>
-<!-- Meta Pixel Code -->
+<!-- Marketing pixels load only after the visitor accepts (see the cookie banner at the end of the page) -->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2460611171425166');
-fbq('track', 'PageView');
+window.phOnConsent = window.phOnConsent || [];
+window.phLoadPixels = function () {
+  var list = window.phOnConsent || [];
+  window.phOnConsent = [];
+  list.forEach(function (fn) { try { fn(); } catch (e) {} });
+};
+/* Meta Pixel */
+window.phOnConsent.push(function () {
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2460611171425166');
+  fbq('track', 'PageView');
+});
+/* To add TikTok later, paste its base code inside another window.phOnConsent.push(function () { ... }); */
+/* Store-button clicks (Meta Lead event). Does nothing until the pixel has loaded. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+  if (!a || typeof fbq !== 'function') return;
+  fbq('track', 'Lead', { content_name: a.href.indexOf('apple') > -1 ? 'App Store' : 'Google Play' });
+}, true);
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<style>
+#phConsent{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:720px;margin:0 auto;background:var(--dark2);border:1px solid var(--border);border-radius:14px;padding:16px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+#phConsent[hidden]{display:none}
+#phConsent p{flex:1 1 320px;font-size:.88rem;line-height:1.55;color:var(--grey)}
+#phConsent a{color:var(--orange2);text-decoration:underline}
+#phConsent .phc-btns{display:flex;gap:10px}
+#phConsent button{min-width:96px;padding:10px 18px;border-radius:8px;font:600 .9rem 'DM Sans',sans-serif;cursor:pointer;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.35)}
+#phConsent button:hover,#phConsent button:focus-visible{border-color:var(--orange);color:var(--orange2)}
+#faq{background:var(--black)}
+#faq .faq-list{max-width:760px;margin:40px auto 0;display:grid;gap:12px;text-align:left}
+#faq details{background:var(--dark2);border:1px solid var(--border);border-radius:12px;padding:18px 22px}
+#faq summary{cursor:pointer;font-family:'Syne',sans-serif;font-weight:700;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:'+';color:var(--orange);font-weight:800}
+#faq details[open] summary::after{content:'\2013'}
+#faq details p{color:var(--grey);line-height:1.7;margin-top:12px;font-size:.97rem}
+#faq details a{color:var(--orange2);text-decoration:underline}
+</style>
 </head>
 <body>
 
@@ -219,17 +280,17 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
     <a onclick="showMain();goTo('how')">How It Works</a>
     <a onclick="showMain();goTo('feat')">Features</a>
     <a onclick="showMain();goTo('countries')">Coverage</a>
-    <a onclick="showMain();goTo('dl')">Get App</a>
+    <a onclick="showMain();goTo('get-app')">Get App</a>
     <a onclick="showPage('contact')">Contact</a>
   </div>
-  <div class="nav-cta" onclick="showMain();goTo('dl')">Download App</div>
+  <div class="nav-cta" onclick="showMain();goTo('get-app')">Download App</div>
   <div class="nav-tog" onclick="toggleMob()"><span></span><span></span><span></span></div>
 </nav>
 <div class="mob-menu" id="mobMenu">
   <a onclick="showMain();goTo('how');toggleMob()">How It Works</a>
   <a onclick="showMain();goTo('feat');toggleMob()">Features</a>
   <a onclick="showMain();goTo('countries');toggleMob()">Coverage</a>
-  <a onclick="showMain();goTo('dl');toggleMob()">Get App</a>
+  <a onclick="showMain();goTo('get-app');toggleMob()">Get App</a>
   <a onclick="showPage('contact');toggleMob()">Contact</a>
 </div>
 
@@ -243,7 +304,7 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
     <h1 class="hh1">Find Any Car Part.<br><em>Anywhere.</em> Fast.</h1>
     <p class="hsub">Partshunter connects buyers and verified sellers to source vehicle spare parts instantly anywhere in the world. New, used, rare — all in one place.</p>
     <div class="hctas">
-      <button class="btnp" onclick="showMain();goTo('dl')">📱 Download App</button>
+      <button class="btnp" onclick="showMain();goTo('get-app')">📱 Download App</button>
       <button class="btns" onclick="showMain();goTo('how')">How It Works →</button>
     </div>
     <div class="hstats">
@@ -660,6 +721,21 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
 </section>
 </section>
 
+<section id="faq">
+  <div class="reveal" style="text-align:center">
+    <div class="lbl">Questions</div>
+    <h2 class="ttl">Frequently asked questions</h2>
+  </div>
+  <div class="faq-list">
+    <details><summary>What is Parts Hunter?</summary><p>Parts Hunter is an app where you post the car part you need, sellers near you send their price, you pay in the app and track the delivery.</p></details>
+    <details><summary>Is the app free?</summary><p>Yes. Parts Hunter is free to download on iPhone and Android.</p></details>
+    <details><summary>How do I pay?</summary><p>You pay inside the app. The payment options available to you depend on your country and are shown at checkout.</p></details>
+    <details><summary>How do I sell on Parts Hunter?</summary><p>Download the app, choose Seller when you sign up, add your store and payout details, and wait for approval. Approved sellers can see buyer requests and send quotes.</p></details>
+    <details><summary>How do I deliver parts as a rider?</summary><p>Download the app, choose Rider when you sign up, upload the documents the app asks for and wait for approval. Approved riders choose which delivery jobs to accept.</p></details>
+    <details><summary>How do I delete my account?</summary><p>You can request deletion of your account and data on the <a href="/delete-account.html">delete account page</a> or by emailing support@partshunter.co.uk.</p></details>
+  </div>
+</section>
+
 <section id="get-app">
   <div class="dli reveal" style="text-align:center">
     <div class="lbl">Get The App</div>
@@ -1021,6 +1097,7 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
 
   <h2>9. Cookies</h2>
   <p>We use essential cookies for Platform operation and analytical cookies (with consent). Manage preferences in your browser settings or the in-app privacy centre.</p>
+  <p>On this website, if you click Accept on our cookie banner we also load the Meta Pixel (from Meta, the owner of Facebook and Instagram). It sets cookies and sends Meta information about your visit, such as pages viewed, store-button taps, your IP address and your device and browser details, so that we can measure our adverts and show them to people who may be interested. If you click Reject we do not load it. You can change your choice at any time with &ldquo;Cookie settings&rdquo; in the footer. See our full <a href="/privacy.html">Privacy Policy</a> and <a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta&rsquo;s privacy policy</a>.</p>
 </div>
 </div>
 
@@ -1106,14 +1183,14 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
     <div class="fbrand">
       <div class="nav-logo" onclick="showMain()" style="font-size:1.2rem"><div class="logo-icon">🔧</div>PARTSHUNTER</div>
       <p>The vehicle spare parts marketplace connecting buyers and verified sellers worldwide. Fast. Trusted. Global.</p>
-      <p style="margin-top:10px;font-size:0.8rem;color:#555">© 2025 KAWHUDS GROUP LTD<br>Co. No. 17092932 — Registered in England &amp; Wales</p>
+      <p style="margin-top:10px;font-size:0.8rem;color:#555">© <span id="phYear">2026</span> KAWHUDS GROUP LTD<br>Co. No. 17092932 — Registered in England &amp; Wales</p>
     </div>
     <div class="fcol">
       <h4>Platform</h4>
       <a onclick="showMain();goTo('how')">How It Works</a>
       <a onclick="showMain();goTo('feat')">Features</a>
       <a onclick="showMain();goTo('countries')">Coverage</a>
-      <a onclick="showMain();goTo('dl')">Download App</a>
+      <a onclick="showMain();goTo('get-app')">Download App</a>
     </div>
     <div class="fcol">
       <h4>Legal</h4>
@@ -1121,6 +1198,7 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
       <a onclick="showPage('refund')">Refund Policy</a>
       <a onclick="showPage('returns')">Return &amp; Exchange</a>
       <a onclick="showPage('privacy')">Privacy Policy</a>
+      <a onclick="phReopenConsent()">Cookie settings</a>
     </div>
     <div class="fcol">
       <h4>Company</h4>
@@ -1167,6 +1245,23 @@ src="https://www.facebook.com/tr?id=2460611171425166&ev=PageView&noscript=1"
   function toggleMob(){document.getElementById('mobMenu').classList.toggle('open')}
   const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.08});
   document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+<div id="phConsent" role="region" aria-label="Cookie choices" hidden>
+  <p>We use Meta cookies to measure our adverts and show them to people who may be interested. Choose Accept or Reject. <a href="/privacy.html">Privacy policy</a></p>
+  <div class="phc-btns"><button type="button" id="phcReject">Reject</button><button type="button" id="phcAccept">Accept</button></div>
+</div>
+<script>
+(function () {
+  var KEY = 'ph_cookie_consent', box = document.getElementById('phConsent');
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  document.getElementById('phcAccept').addEventListener('click', function () { set('granted'); box.hidden = true; window.phLoadPixels(); });
+  document.getElementById('phcReject').addEventListener('click', function () { set('denied'); box.hidden = true; if (window.fbq) { fbq('consent', 'revoke'); } });
+  window.phReopenConsent = function () { box.hidden = false; };
+  var y = document.getElementById('phYear'); if (y) y.textContent = new Date().getFullYear();
+  var c = get();
+  if (c === 'granted') { window.phLoadPixels(); } else if (c !== 'denied') { box.hidden = false; }
+})();
 </script>
 </body>
 </html>
