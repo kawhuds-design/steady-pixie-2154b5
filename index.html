@@ -280,17 +280,17 @@ document.addEventListener('click', function (e) {
     <a onclick="showMain();goTo('how')">How It Works</a>
     <a onclick="showMain();goTo('feat')">Features</a>
     <a onclick="showMain();goTo('countries')">Coverage</a>
-    <a onclick="showMain();goTo('get-app')">Get App</a>
+    <a onclick="installApp()">Get App</a>
     <a onclick="showPage('contact')">Contact</a>
   </div>
-  <div class="nav-cta" onclick="showMain();goTo('get-app')">Download App</div>
+  <div class="nav-cta" onclick="installApp()">Install Now</div>
   <div class="nav-tog" onclick="toggleMob()"><span></span><span></span><span></span></div>
 </nav>
 <div class="mob-menu" id="mobMenu">
   <a onclick="showMain();goTo('how');toggleMob()">How It Works</a>
   <a onclick="showMain();goTo('feat');toggleMob()">Features</a>
   <a onclick="showMain();goTo('countries');toggleMob()">Coverage</a>
-  <a onclick="showMain();goTo('get-app');toggleMob()">Get App</a>
+  <a onclick="installApp();toggleMob()">Get App</a>
   <a onclick="showPage('contact');toggleMob()">Contact</a>
 </div>
 
@@ -304,7 +304,7 @@ document.addEventListener('click', function (e) {
     <h1 class="hh1">Find Any Car Part.<br><em>Anywhere.</em> Fast.</h1>
     <p class="hsub">Post the part you need and get quotes from sellers in your area, wherever you are in the world. Pay in the app and track your delivery. New, used, rare — all in one place.</p>
     <div class="hctas">
-      <button class="btnp" onclick="showMain();goTo('get-app')">📱 Download App</button>
+      <button class="btnp" onclick="installApp()">📱 Install Now</button>
       <button class="btns" onclick="showMain();goTo('how')">How It Works →</button>
     </div>
     <div class="hstats">
@@ -1190,7 +1190,7 @@ document.addEventListener('click', function (e) {
       <a onclick="showMain();goTo('how')">How It Works</a>
       <a onclick="showMain();goTo('feat')">Features</a>
       <a onclick="showMain();goTo('countries')">Coverage</a>
-      <a onclick="showMain();goTo('get-app')">Download App</a>
+      <a onclick="installApp()">Install App</a>
     </div>
     <div class="fcol">
       <h4>Legal</h4>
@@ -1241,6 +1241,19 @@ document.addEventListener('click', function (e) {
   }
   function goTo(id){
     setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'})},60);
+  }
+  /* Install Now: phones go straight to their store, other devices scroll to both store buttons. */
+  function phStoreUrl(){
+    var ua=navigator.userAgent||'';
+    if(/android/i.test(ua))return 'https://play.google.com/store/apps/details?id=com.partshunter.app';
+    if(/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))return 'https://apps.apple.com/app/id6789547633';
+    return '';
+  }
+  function installApp(){
+    var url=phStoreUrl();
+    if(!url){showMain();goTo('get-app');return;}
+    if(typeof fbq==='function')fbq('track','Lead',{content_name:url.indexOf('apple')>-1?'App Store':'Google Play'});
+    window.location.href=url;
   }
   function toggleMob(){document.getElementById('mobMenu').classList.toggle('open')}
   const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.08});
